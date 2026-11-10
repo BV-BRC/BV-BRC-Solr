@@ -76,6 +76,8 @@
     <field name="sequencing_platform" type="string_ci" indexed="true" stored="true"/>
     <field name="sequencing_depth" type="string_ci" indexed="true" stored="true"/>
     <field name="assembly_method" type="string_ci" indexed="true" stored="true"/>
+    <field name="annotation_method" type="string_ci" indexed="true" stored="true"/>
+    <field name="annotation_job_id" type="string" indexed="true" stored="true"/>
 
     <!-- genome statistics -->
     <field name="chromosomes" type="int" indexed="true" stored="true"/>
