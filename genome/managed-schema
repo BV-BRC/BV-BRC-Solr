@@ -123,7 +123,7 @@
     <field name="isolation_source" type="string_ci" indexed="true" stored="true"/>
     <field name="isolation_comments" type="string_ci" indexed="true" stored="true"/>
     <field name="collection_date" type="string" indexed="true" stored="true"/>
-    <field name="collection_date_dr" type="rdate" indexed="true" stored="false"/>
+    <field name="collection_date_dr" type="rdate" indexed="true" stored="true"/>
     <field name="collection_year" type="int" indexed="true" stored="true"/>
     <field name="season" type="string" indexed="true" stored="true"/>
 
