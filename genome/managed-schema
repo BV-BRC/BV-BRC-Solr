@@ -69,6 +69,7 @@
     <field name="ncbi_project_id" type="string" indexed="true" stored="true"/><!-- deprecate -->
     <field name="refseq_project_id" type="string" indexed="true" stored="true"/><!-- deprecate -->
     <field name="genbank_accessions" type="string_ci" indexed="true" stored="true"/>
+    <field name="genbank_accessions_alternate" type="string_ci" indexed="true" stored="true"/>
     <field name="refseq_accessions" type="string_ci" indexed="true" stored="true"/><!-- deprecate -->
 
     <field name="sequencing_centers" type="string_ci" indexed="true" stored="true"/>

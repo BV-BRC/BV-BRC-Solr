@@ -8,6 +8,7 @@
     <field name="sequence_id" type="string" indexed="true" stored="true"/>
     <field name="p2_sequence_id" type="int" indexed="true" stored="true"/><!-- deprecated -->
     <field name="accession" type="string" indexed="true" stored="true"/>
+    <field name="accession_alternate" type="string_ci" indexed="true" stored="true"/>
     <field name="gi" type="int" indexed="true" stored="true"/>
 
     <field name="sequence_type" type="string_ci" indexed="true" stored="true"/>
